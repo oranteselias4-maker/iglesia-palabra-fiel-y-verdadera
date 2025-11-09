@@ -1,0 +1,25 @@
+.calendar-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+}
+
+.calendar-table th,
+.calendar-table td {
+    border: 1px solid #ddd;
+    padding: 8px 10px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.calendar-table th {
+    background-color: #a63838;
+    color: white;
+}
+
+.today {
+    background-color: #2ecc71;
+    color: white;
+    font-weight: bold;
+    border-radius: 4px;
+}
